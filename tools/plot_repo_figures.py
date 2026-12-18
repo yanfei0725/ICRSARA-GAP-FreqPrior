@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the three figures shipped in the iSARA-BSA repository.
+"""Generate the three figures shipped in the ICRSARA-GAP-FreqPrior repository.
 
 Also writes TensorBoard scalar events for the 261-500 training segment.
 
