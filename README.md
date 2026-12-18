@@ -1,6 +1,9 @@
-# iSARA-BSA
+# ICRSARA-GAP-FreqPrior
 
-Offline VFM caching, spatially enhanced text-routed alignment, and trainable bidirectional sparse attention for video diffusion transformers.
+Integrated CREPA + GAP generation-aware prior + FreqPrior for video diffusion transformers.
+(Formerly `iSARA-BSA`; renamed 2026-12-18.)
+
+Offline VFM caching, spatially enhanced text-routed alignment, generation-aware patch alignment, frequency-domain prior and trainable bidirectional sparse attention.
 
 Four decoupled pieces:
 
